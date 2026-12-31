@@ -1,7 +1,7 @@
 {
   "name": "خصومات المهندسين بالإسماعيلية",
   "short_name": "خصومات المهندسين",
-  "description": "دليل الخصومات والتعاقدات الحصرية لأعضاء نقابة المهندسين بالإسماعيلية وأسرهم",
+  "description": "دليل الخصومات والتعاقدات الحصرية لأعضاء نقابة المهندسين بالإسماعيلية وأسرهم — لجنة العلاقات العامة والإعلام",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
@@ -21,12 +21,13 @@
       "src": "./icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "./icons/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

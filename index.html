@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>خصومات المهندسين بالإسماعيلية</title>
-<meta name="description" content="دليل الخصومات والتعاقدات الحصرية لأعضاء نقابة المهندسين بالإسماعيلية وأسرهم — لجنة العلاقات العامة والإعلام.">
+<meta name="description" content="دليل الخصومات والتعاقدات الحصرية لأعضاء نقابة المهندسين بالإسماعيلية وأسرهم — تحت رعاية المهندس محمد عبد الرحمن سليمان نقيب مهندسي الإسماعيلية.">
 <meta name="theme-color" content="#0b5a37">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -13,18 +13,18 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:title" content="خصومات المهندسين بالإسماعيلية">
-<meta property="og:description" content="دليل العروض والتعاقدات الحصرية للمهندسين وأسرهم — صيدليات، مطاعم، كافيهات، معامل، نظارات، علاج طبيعي والمزيد.">
+<meta property="og:description" content="دليل العروض والتعاقدات الحصرية للمهندسين وأسرهم — تحت رعاية المهندس محمد عبد الرحمن سليمان نقيب مهندسي الإسماعيلية.">
 <meta property="og:url" content="https://moharby.github.io/ismailia-engineers-discounts/">
 <meta property="og:image" content="https://moharby.github.io/ismailia-engineers-discounts/icons/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="خصومات المهندسين بالإسماعيلية">
-<meta name="twitter:description" content="دليل العروض والتعاقدات الحصرية لأعضاء نقابة المهندسين بالإسماعيلية وأسرهم.">
+<meta name="twitter:description" content="دليل العروض والتعاقدات الحصرية للمهندسين وأسرهم — تحت رعاية المهندس محمد عبد الرحمن سليمان نقيب مهندسي الإسماعيلية.">
 <meta name="twitter:image" content="https://moharby.github.io/ismailia-engineers-discounts/icons/og-image.png">
 <link rel="manifest" href="./manifest.json">
-<link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
@@ -66,23 +66,35 @@ body{
 header{
   background-color:var(--brand);
   background-image:
-    radial-gradient(circle at 12% 90%,rgba(224,168,46,.2),transparent 46%),
+    radial-gradient(circle at 12% 90%,rgba(224,168,46,.22),transparent 48%),
     linear-gradient(#ffffff14 1px,transparent 1px),
     linear-gradient(90deg,#ffffff14 1px,transparent 1px);
   background-size:100% 100%,22px 22px,22px 22px;
   color:#fff;
-  padding:calc(20px + env(safe-area-inset-top)) 18px 20px;
+  padding:calc(20px + env(safe-area-inset-top)) 16px 18px;
   border-bottom:4px solid var(--gold);
 }
 .hdr-inner{max-width:560px;margin:auto}
 .hdr-top{display:flex;align-items:center;gap:12px}
 .hdr-icon{
-  width:50px;height:50px;border-radius:14px;flex:none;
-  border:2px solid rgba(224,168,46,.55);
-  box-shadow:0 4px 12px rgba(0,0,0,.2);
+  width:56px;height:56px;border-radius:16px;flex:none;
+  background:#fff;padding:5px;object-fit:contain;
+  border:2px solid rgba(224,168,46,.72);
+  box-shadow:0 4px 14px rgba(0,0,0,.22);
 }
-h1{font-size:1.35rem;font-weight:800;line-height:1.3}
-header p{font-size:.82rem;opacity:.9;margin-top:2px}
+h1{font-size:1.32rem;font-weight:800;line-height:1.3}
+header p{font-size:.8rem;opacity:.92;margin-top:2px;line-height:1.5}
+.patron-strip{
+  margin-top:12px;
+  padding:8px 12px;
+  border-radius:10px;
+  background:rgba(255,255,255,.11);
+  border-inline-start:3px solid var(--gold);
+  font-size:.77rem;line-height:1.55;
+}
+.patron-strip .lbl{color:#f8d97c;font-weight:600;margin-inline-end:4px}
+.patron-strip b{font-weight:800;color:#fff}
+.patron-strip .role{opacity:.9;display:inline-block}
 .meta-row{
   display:flex;flex-wrap:wrap;align-items:center;gap:8px;
   margin-top:12px;
@@ -93,7 +105,7 @@ header p{font-size:.82rem;opacity:.9;margin-top:2px}
   padding:5px 11px;border-radius:999px;
 }
 #inst{
-  font:600 .82rem Alexandria,sans-serif;
+  font:600 .8rem Alexandria,sans-serif;
   background:var(--gold);color:var(--gold-ink);
   border:0;border-radius:999px;padding:7px 14px;
   cursor:pointer;display:inline-flex;align-items:center;gap:6px;
@@ -159,7 +171,7 @@ header p{font-size:.82rem;opacity:.9;margin-top:2px}
 }
 main{
   width:100%;max-width:560px;margin:0 auto;flex:1;
-  padding:14px 14px calc(24px + env(safe-area-inset-bottom));
+  padding:14px 14px 10px;
 }
 .result-info{
   font-size:.82rem;color:var(--mute);margin-bottom:10px;
@@ -215,10 +227,46 @@ li{margin-bottom:2px}
   padding:8px 16px;cursor:pointer;
 }
 footer{
-  max-width:560px;width:100%;margin:0 auto;
-  text-align:center;font-size:.76rem;color:var(--mute);
-  padding:0 16px calc(24px + env(safe-area-inset-bottom));
-  line-height:1.7;
+  max-width:560px;width:100%;margin:6px auto 0;
+  padding:0 14px calc(26px + env(safe-area-inset-bottom));
+}
+.credit-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-top:3px solid var(--gold);
+  border-radius:18px;
+  padding:18px 16px 16px;
+  text-align:center;
+  box-shadow:var(--shadow);
+}
+.credit-logo-box{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:#fff;border-radius:16px;padding:10px 18px;
+  border:1px solid rgba(11,90,55,.12);
+  margin-bottom:14px;
+}
+.credit-logo{
+  width:155px;height:auto;display:block;
+}
+.credit-block{padding:4px 0}
+.credit-lbl{
+  font-size:.73rem;font-weight:600;color:var(--gold);
+  letter-spacing:.2px;margin-bottom:2px;
+}
+.credit-name{
+  font-size:.95rem;font-weight:800;color:var(--ink);line-height:1.45;
+}
+.credit-role{
+  font-size:.78rem;color:var(--mute);line-height:1.5;
+}
+.credit-sep{
+  width:56px;height:2px;background:rgba(224,168,46,.45);
+  border-radius:999px;margin:12px auto;
+}
+.credit-note{
+  margin-top:14px;padding-top:12px;
+  border-top:1px dashed var(--border);
+  font-size:.74rem;color:var(--mute);line-height:1.65;
 }
 a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 </style>
@@ -227,11 +275,16 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 <header>
   <div class="hdr-inner">
     <div class="hdr-top">
-      <img class="hdr-icon" src="./icons/icon.svg" alt="" width="50" height="50">
+      <img class="hdr-icon" src="./icons/committee-mark.png" alt="شعار لجنة العلاقات العامة والإعلام" width="56" height="56">
       <div>
         <h1>خصومات المهندسين</h1>
         <p>نقابة المهندسين بالإسماعيلية — لجنة العلاقات العامة والإعلام</p>
       </div>
+    </div>
+    <div class="patron-strip">
+      <span class="lbl">تحت رعاية</span>
+      <b>المهندس محمد عبد الرحمن سليمان</b>
+      <span class="role">نقيب مهندسي الإسماعيلية</span>
     </div>
     <div class="meta-row">
       <span id="stats"></span>
@@ -253,8 +306,22 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 <main id="app"></main>
 
 <footer>
-  📌 يرجى إبراز كارنيه النقابة الساري عند التعامل أو طلب التوصيل.<br>
-  لجنة العلاقات العامة والإعلام — نقابة المهندسين بالإسماعيلية
+  <section class="credit-card" aria-label="الرعاية ولجنة العلاقات العامة والإعلام">
+    <div class="credit-logo-box">
+      <img class="credit-logo" src="./icons/committee-logo.png" alt="لجنة العلاقات العامة والإعلام - نقابة المهندسين بالإسماعيلية" loading="lazy" decoding="async">
+    </div>
+    <div class="credit-block">
+      <div class="credit-lbl">تحت رعاية</div>
+      <div class="credit-name">المهندس محمد عبد الرحمن سليمان</div>
+      <div class="credit-role">نقيب مهندسي الإسماعيلية</div>
+    </div>
+    <div class="credit-sep" aria-hidden="true"></div>
+    <div class="credit-block">
+      <div class="credit-name">مهندس محمد حربي أبو المجد</div>
+      <div class="credit-role">عضو مجلس إدارة نقابة المهندسين بالإسماعيلية</div>
+    </div>
+    <p class="credit-note">📌 يرجى إبراز كارنيه النقابة الساري عند التعامل أو طلب التوصيل.</p>
+  </section>
 </footer>
 
 <script src="./data.js"></script>
